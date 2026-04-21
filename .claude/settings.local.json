@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradle --version)",
+      "Bash(curl -sSLfo /d/Projects/Fitness_set_tracker/gradle/wrapper/gradle-wrapper.jar \"https://raw.githubusercontent.com/gradle/gradle/v8.10.2/gradle/wrapper/gradle-wrapper.jar\")",
+      "Bash(unzip -p /d/Projects/Fitness_set_tracker/gradle/wrapper/gradle-wrapper.jar META-INF/MANIFEST.MF)",
+      "Bash(unzip -l /d/Projects/Fitness_set_tracker/gradle/wrapper/gradle-wrapper.jar)",
+      "Bash(curl -sSLfo /d/Projects/Fitness_set_tracker/gradlew \"https://raw.githubusercontent.com/gradle/gradle/v8.10.2/gradlew\")",
+      "Bash(curl -sSLfo /d/Projects/Fitness_set_tracker/gradlew.bat \"https://raw.githubusercontent.com/gradle/gradle/v8.10.2/gradlew.bat\")",
+      "Bash(chmod +x /d/Projects/Fitness_set_tracker/gradlew)"
+    ]
+  }
+}
